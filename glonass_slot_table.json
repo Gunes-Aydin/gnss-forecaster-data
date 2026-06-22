@@ -1,0 +1,13 @@
+{
+  "generated": "2025-01-15T00:00:00Z",
+  "source": "Bundled fallback (manuel doğrulanmış uzun-ömürlü GLONASS-M uyduları)",
+  "_note": "Bu dosya GNSS Forecaster uygulamasının açılışta çektiği GLONASS NORAD ↔ slot tablosudur. Yeni uydular eklendikçe veya filo değiştikçe IGS sinex (igs.snx) ya da Russian IAC bilgilerinden güncellenmesi gerekir. README.md bakım sürecini açıklar.",
+  "entries": [
+    { "norad": 32275, "slot": 7,  "name": "COSMOS 2456 (GLONASS-M)" },
+    { "norad": 36111, "slot": 5,  "name": "COSMOS 2476 (GLONASS-M)" },
+    { "norad": 36112, "slot": 17, "name": "COSMOS 2477 (GLONASS-M)" },
+    { "norad": 37372, "slot": 23, "name": "COSMOS 2491 (GLONASS-M)" },
+    { "norad": 37868, "slot": 11, "name": "COSMOS 2492 (GLONASS-M)" },
+    { "norad": 37869, "slot": 21, "name": "COSMOS 2493 (GLONASS-M)" }
+  ]
+}
